@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Go Language and GIN Web Framework** and **NEXTJS with Shadcn UI**
 
-- 👨‍💻 All of my projects are available at [https://andikaps.com](https://dikaps.com)
+- 👨‍💻 All of my projects are available at [https://andikaps.com](https://andikaps.com)
 
 - 📫 How to reach me **docs.dikaps@gmail.com**
 
